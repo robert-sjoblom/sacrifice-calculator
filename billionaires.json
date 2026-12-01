@@ -1,73 +1,73 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "people": [
     [
       "Elon Musk",
-      862.8
+      890.4
     ],
     [
       "Jeff Bezos",
-      373.3
+      377.4
     ],
     [
       "Larry Page",
-      228.6
-    ],
-    [
-      "Mark Zuckerberg",
-      216.1
+      244
     ],
     [
       "Sergey Brin",
-      210.5
+      224.6
+    ],
+    [
+      "Mark Zuckerberg",
+      217.6
     ],
     [
       "Michael Dell",
-      194.6
+      193.7
     ],
     [
       "Warren Buffett",
-      159.8
-    ],
-    [
-      "Rob Walton & family",
-      155.1
+      157.6
     ],
     [
       "Steve Ballmer",
-      154.3
+      152.9
     ],
     [
-      "Jim Walton & family",
-      151.8
-    ],
-    [
-      "Amancio Ortega",
-      147.8
+      "Rob Walton & family",
+      152.3
     ],
     [
       "Larry Ellison",
-      146
+      150
+    ],
+    [
+      "Jim Walton & family",
+      149
+    ],
+    [
+      "Amancio Ortega",
+      145.6
     ],
     [
       "Alice Walton",
-      141.1
+      138.4
     ],
     [
       "Jensen Huang",
-      131.4
+      133.1
     ],
     [
       "Carlos Slim Helu & family",
-      122.4
+      123.5
     ],
     [
       "Bill Gates",
-      120.7
+      120.4
     ],
     [
       "Bernard Arnault & family",
-      118.9
+      116.3
     ],
     [
       "Changpeng Zhao",
@@ -75,11 +75,11 @@
     ],
     [
       "Francoise Bettencourt Meyers & family",
-      102.3
+      102.5
     ],
     [
       "Mukesh Ambani",
-      96.8
+      95.4
     ],
     [
       "Michael Bloomberg",
@@ -87,7 +87,7 @@
     ],
     [
       "Thomas Peterffy",
-      91.4
+      92.1
     ],
     [
       "Giancarlo Devasini",
@@ -103,7 +103,7 @@
     ],
     [
       "Gautam Adani",
-      82.8
+      80.4
     ],
     [
       "Jeff Yass",
@@ -115,11 +115,11 @@
     ],
     [
       "Tadashi Yanai & family",
-      72.2
+      71.5
     ],
     [
       "Zhong Shanshan",
-      65.7
+      66.2
     ]
   ]
 }
