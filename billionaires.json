@@ -1,73 +1,69 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "people": [
     [
       "Elon Musk",
-      890.4
+      894.4
     ],
     [
       "Jeff Bezos",
-      377.4
+      380.2
     ],
     [
       "Larry Page",
-      244
+      242.3
     ],
     [
       "Sergey Brin",
-      224.6
+      223
     ],
     [
       "Mark Zuckerberg",
-      217.6
+      221.6
     ],
     [
       "Michael Dell",
-      193.7
-    ],
-    [
-      "Warren Buffett",
-      157.6
-    ],
-    [
-      "Steve Ballmer",
-      152.9
+      204.1
     ],
     [
       "Rob Walton & family",
-      152.3
+      150.3
     ],
     [
-      "Larry Ellison",
-      150
-    ],
-    [
-      "Jim Walton & family",
-      149
+      "Steve Ballmer",
+      149.6
     ],
     [
       "Amancio Ortega",
-      145.6
+      147.2
+    ],
+    [
+      "Jim Walton & family",
+      147.1
+    ],
+    [
+      "Larry Ellison",
+      146.5
     ],
     [
       "Alice Walton",
-      138.4
+      136.5
     ],
     [
       "Jensen Huang",
-      133.1
+      132.3
     ],
     [
       "Carlos Slim Helu & family",
-      123.5
+      123.2
     ],
     [
       "Bill Gates",
-      120.4
+      119.5
     ],
     [
       "Bernard Arnault & family",
-      116.3
+      116.6
     ],
     [
       "Changpeng Zhao",
@@ -75,19 +71,19 @@
     ],
     [
       "Francoise Bettencourt Meyers & family",
-      102.5
-    ],
-    [
-      "Mukesh Ambani",
-      95.4
+      104.2
     ],
     [
       "Michael Bloomberg",
       94.9
     ],
     [
+      "Mukesh Ambani",
+      94.4
+    ],
+    [
       "Thomas Peterffy",
-      92.1
+      90.2
     ],
     [
       "Giancarlo Devasini",
@@ -103,7 +99,7 @@
     ],
     [
       "Gautam Adani",
-      80.4
+      81
     ],
     [
       "Jeff Yass",
@@ -115,11 +111,15 @@
     ],
     [
       "Tadashi Yanai & family",
-      71.5
+      71.9
     ],
     [
       "Zhong Shanshan",
-      66.2
+      66.8
+    ],
+    [
+      "Dieter Schwarz",
+      60.6
     ]
   ]
 }
