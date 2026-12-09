@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "people": [
     [
       "Elon Musk",
-      822.6
+      856.7
     ],
     [
       "Jeff Bezos",
-      374.3
+      378
     ],
     [
       "Larry Page",
-      238.1
+      235.3
     ],
     [
       "Mark Zuckerberg",
-      223.4
+      226.8
     ],
     [
       "Sergey Brin",
-      219.2
+      216.6
     ],
     [
       "Michael Dell",
-      193
-    ],
-    [
-      "Amancio Ortega",
-      149
-    ],
-    [
-      "Rob Walton & family",
-      148.4
+      195.7
     ],
     [
       "Steve Ballmer",
-      145.7
+      150.3
+    ],
+    [
+      "Rob Walton & family",
+      148.9
+    ],
+    [
+      "Amancio Ortega",
+      148.8
     ],
     [
       "Jim Walton & family",
-      145.1
+      145.7
     ],
     [
       "Alice Walton",
-      134.6
+      135.1
     ],
     [
       "Larry Ellison",
-      131.8
+      134.4
     ],
     [
       "Carlos Slim Helu & family",
-      121.6
+      122.6
     ],
     [
       "Bill Gates",
-      119.6
+      119.8
     ],
     [
       "Bernard Arnault & family",
-      117.1
-    ],
-    [
-      "Jensen Huang",
-      114.7
+      116.3
     ],
     [
       "Changpeng Zhao",
       114.6
     ],
     [
+      "Jensen Huang",
+      113.8
+    ],
+    [
       "Francoise Bettencourt Meyers & family",
-      105.5
+      105.8
     ],
     [
       "Michael Bloomberg",
@@ -79,15 +79,15 @@
     ],
     [
       "Mukesh Ambani",
-      92.8
+      91.7
+    ],
+    [
+      "Thomas Peterffy",
+      91.1
     ],
     [
       "Giancarlo Devasini",
       89.3
-    ],
-    [
-      "Thomas Peterffy",
-      88.7
     ],
     [
       "Julia Koch & family",
@@ -99,7 +99,7 @@
     ],
     [
       "Gautam Adani",
-      78.7
+      78.3
     ],
     [
       "Jeff Yass",
@@ -111,15 +111,15 @@
     ],
     [
       "Tadashi Yanai & family",
-      66.4
+      66.9
     ],
     [
       "Zhong Shanshan",
-      65.5
+      66.1
     ],
     [
       "Dieter Schwarz",
-      61
+      60.9
     ]
   ]
 }
