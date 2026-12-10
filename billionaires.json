@@ -1,89 +1,89 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "people": [
     [
       "Elon Musk",
-      856.7
+      865.1
     ],
     [
       "Jeff Bezos",
-      378
+      376.3
     ],
     [
       "Larry Page",
-      235.3
+      233.9
     ],
     [
       "Mark Zuckerberg",
-      226.8
+      223.6
     ],
     [
       "Sergey Brin",
-      216.6
+      215.4
     ],
     [
       "Michael Dell",
-      195.7
-    ],
-    [
-      "Steve Ballmer",
-      150.3
-    ],
-    [
-      "Rob Walton & family",
-      148.9
+      199.9
     ],
     [
       "Amancio Ortega",
+      149
+    ],
+    [
+      "Rob Walton & family",
       148.8
     ],
     [
       "Jim Walton & family",
-      145.7
+      145.6
     ],
     [
-      "Alice Walton",
-      135.1
+      "Steve Ballmer",
+      145.5
     ],
     [
       "Larry Ellison",
-      134.4
+      136.2
+    ],
+    [
+      "Alice Walton",
+      135
     ],
     [
       "Carlos Slim Helu & family",
-      122.6
+      123.7
     ],
     [
       "Bill Gates",
-      119.8
+      119.3
+    ],
+    [
+      "Jensen Huang",
+      116.3
     ],
     [
       "Bernard Arnault & family",
-      116.3
+      116.1
     ],
     [
       "Changpeng Zhao",
       114.6
     ],
     [
-      "Jensen Huang",
-      113.8
-    ],
-    [
       "Francoise Bettencourt Meyers & family",
-      105.8
+      105.5
     ],
     [
       "Michael Bloomberg",
       94.9
     ],
     [
-      "Mukesh Ambani",
-      91.7
+      "Thomas Peterffy",
+      93
     ],
     [
-      "Thomas Peterffy",
-      91.1
+      "Mukesh Ambani",
+      89.7
     ],
     [
       "Giancarlo Devasini",
@@ -99,7 +99,7 @@
     ],
     [
       "Gautam Adani",
-      78.3
+      78.6
     ],
     [
       "Jeff Yass",
@@ -110,16 +110,16 @@
       76.9
     ],
     [
-      "Tadashi Yanai & family",
-      66.9
+      "Zhong Shanshan",
+      67.6
     ],
     [
-      "Zhong Shanshan",
-      66.1
+      "Tadashi Yanai & family",
+      67.5
     ],
     [
       "Dieter Schwarz",
-      60.9
+      60.8
     ]
   ]
 }
