@@ -1,77 +1,77 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "people": [
     [
       "Elon Musk",
-      865.1
+      871
     ],
     [
       "Jeff Bezos",
-      376.3
+      369.6
     ],
     [
       "Larry Page",
-      233.9
+      225.8
     ],
     [
       "Mark Zuckerberg",
-      223.6
+      223
     ],
     [
       "Sergey Brin",
-      215.4
+      207.9
     ],
     [
       "Michael Dell",
-      199.9
-    ],
-    [
-      "Amancio Ortega",
-      149
+      193.9
     ],
     [
       "Rob Walton & family",
-      148.8
+      147.4
+    ],
+    [
+      "Amancio Ortega",
+      147.3
     ],
     [
       "Jim Walton & family",
-      145.6
+      144.1
     ],
     [
       "Steve Ballmer",
-      145.5
+      141.4
     ],
     [
       "Larry Ellison",
-      136.2
+      133.7
     ],
     [
       "Alice Walton",
-      135
+      133.6
     ],
     [
       "Carlos Slim Helu & family",
-      123.7
+      121.2
     ],
     [
       "Bill Gates",
-      119.3
-    ],
-    [
-      "Jensen Huang",
-      116.3
-    ],
-    [
-      "Bernard Arnault & family",
-      116.1
+      117.3
     ],
     [
       "Changpeng Zhao",
       114.6
     ],
     [
+      "Bernard Arnault & family",
+      114.2
+    ],
+    [
+      "Jensen Huang",
+      110.1
+    ],
+    [
       "Francoise Bettencourt Meyers & family",
-      105.5
+      104.5
     ],
     [
       "Michael Bloomberg",
@@ -79,11 +79,11 @@
     ],
     [
       "Thomas Peterffy",
-      93
+      90.4
     ],
     [
       "Mukesh Ambani",
-      89.7
+      89.8
     ],
     [
       "Giancarlo Devasini",
@@ -115,11 +115,11 @@
     ],
     [
       "Tadashi Yanai & family",
-      67.5
+      67.3
     ],
     [
       "Dieter Schwarz",
-      60.8
+      61.2
     ]
   ]
 }
