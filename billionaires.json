@@ -1,93 +1,93 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "people": [
     [
       "Elon Musk",
-      918.1
+      949.6
     ],
     [
       "Jeff Bezos",
-      369.9
+      378
     ],
     [
       "Mark Zuckerberg",
-      232.7
+      241.4
     ],
     [
       "Larry Page",
-      221
+      231.6
     ],
     [
       "Sergey Brin",
-      203.5
+      213.3
     ],
     [
       "Michael Dell",
-      198
+      210.7
     ],
     [
       "Larry Ellison",
-      151.2
+      160.2
     ],
     [
       "Amancio Ortega",
-      144
+      144.1
     ],
     [
       "Rob Walton & family",
-      142.7
-    ],
-    [
-      "Jim Walton & family",
-      139.5
+      143.3
     ],
     [
       "Steve Ballmer",
-      136.5
+      140.8
+    ],
+    [
+      "Jim Walton & family",
+      140.1
     ],
     [
       "Alice Walton",
-      129
+      129.6
+    ],
+    [
+      "Jensen Huang",
+      120.5
     ],
     [
       "Carlos Slim Helu & family",
-      116
+      117.1
     ],
     [
       "Bill Gates",
-      115.4
+      116
     ],
     [
       "Changpeng Zhao",
       114.6
     ],
     [
-      "Jensen Huang",
-      108.2
-    ],
-    [
       "Bernard Arnault & family",
-      105
+      105.8
     ],
     [
       "Francoise Bettencourt Meyers & family",
-      102.5
+      100.5
     ],
     [
       "Michael Bloomberg",
       94.9
     ],
     [
+      "Thomas Peterffy",
+      93.6
+    ],
+    [
       "Giancarlo Devasini",
       89.3
     ],
     [
-      "Thomas Peterffy",
-      89.1
-    ],
-    [
       "Mukesh Ambani",
-      87.8
+      88
     ],
     [
       "Julia Koch & family",
@@ -102,24 +102,24 @@
       77.8
     ],
     [
-      "Gautam Adani",
-      77.3
-    ],
-    [
       "Charles Koch & family",
       76.9
     ],
     [
+      "Gautam Adani",
+      76.7
+    ],
+    [
       "Zhong Shanshan",
-      66.9
+      66.7
     ],
     [
       "Tadashi Yanai & family",
-      63.9
+      64.1
     ],
     [
-      "Dieter Schwarz",
-      59.5
+      "Liang Wenfeng",
+      58.9
     ]
   ]
 }
