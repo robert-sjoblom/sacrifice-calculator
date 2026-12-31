@@ -1,65 +1,65 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "people": [
     [
       "Elon Musk",
-      962
+      945.4
     ],
     [
       "Jeff Bezos",
-      390.9
+      389
     ],
     [
       "Mark Zuckerberg",
-      247.6
+      241.9
     ],
     [
       "Larry Page",
-      236.3
+      233.7
     ],
     [
       "Sergey Brin",
-      217.6
+      215.1
     ],
     [
       "Michael Dell",
-      214.4
+      214.3
     ],
     [
       "Larry Ellison",
-      155.6
-    ],
-    [
-      "Rob Walton & family",
-      147.4
+      153.4
     ],
     [
       "Amancio Ortega",
-      147.1
+      146.7
     ],
     [
       "Steve Ballmer",
-      146.5
+      146.6
+    ],
+    [
+      "Rob Walton & family",
+      146.2
     ],
     [
       "Jim Walton & family",
-      144.1
+      143
     ],
     [
       "Alice Walton",
-      133.6
-    ],
-    [
-      "Jensen Huang",
-      122.5
+      132.4
     ],
     [
       "Carlos Slim Helu & family",
       121.5
     ],
     [
+      "Jensen Huang",
+      119.6
+    ],
+    [
       "Bill Gates",
-      118.9
+      118.5
     ],
     [
       "Changpeng Zhao",
@@ -67,31 +67,31 @@
     ],
     [
       "Bernard Arnault & family",
-      108.2
+      107.7
     ],
     [
       "Francoise Bettencourt Meyers & family",
-      101.3
-    ],
-    [
-      "Thomas Peterffy",
-      95.1
+      101.5
     ],
     [
       "Michael Bloomberg",
       94.9
     ],
     [
+      "Thomas Peterffy",
+      93.5
+    ],
+    [
       "Giancarlo Devasini",
       89.3
     ],
     [
-      "Mukesh Ambani",
-      84.9
-    ],
-    [
       "Julia Koch & family",
       84.6
+    ],
+    [
+      "Mukesh Ambani",
+      84.1
     ],
     [
       "Zhang Yiming",
@@ -107,19 +107,19 @@
     ],
     [
       "Gautam Adani",
-      72.9
+      71.7
     ],
     [
       "Zhong Shanshan",
-      67.7
+      67.6
     ],
     [
       "Tadashi Yanai & family",
-      63.7
+      64
     ],
     [
       "Liang Wenfeng",
-      59.2
+      59.3
     ]
   ]
 }
