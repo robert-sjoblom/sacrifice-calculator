@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "people": [
     [
       "Elon Musk",
@@ -34,12 +34,12 @@
       146.1
     ],
     [
-      "Amancio Ortega",
-      145.7
-    ],
-    [
       "Steve Ballmer",
       145.4
+    ],
+    [
+      "Amancio Ortega",
+      145.1
     ],
     [
       "Jim Walton & family",
@@ -51,7 +51,7 @@
     ],
     [
       "Carlos Slim Helu & family",
-      121
+      120.9
     ],
     [
       "Jensen Huang",
@@ -59,7 +59,7 @@
     ],
     [
       "Bill Gates",
-      117.9
+      117.8
     ],
     [
       "Changpeng Zhao",
@@ -67,11 +67,11 @@
     ],
     [
       "Bernard Arnault & family",
-      106.4
+      105.8
     ],
     [
       "Francoise Bettencourt Meyers & family",
-      100.9
+      100.4
     ],
     [
       "Michael Bloomberg",
@@ -87,7 +87,7 @@
     ],
     [
       "Mukesh Ambani",
-      85.3
+      85.4
     ],
     [
       "Julia Koch & family",
@@ -107,19 +107,19 @@
     ],
     [
       "Gautam Adani",
-      72.8
+      72.7
     ],
     [
       "Zhong Shanshan",
-      67.8
+      67.7
     ],
     [
       "Tadashi Yanai & family",
-      64.1
+      63.9
     ],
     [
       "Liang Wenfeng",
-      59.4
+      59.3
     ]
   ]
 }
